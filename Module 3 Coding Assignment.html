@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fusion Eats - Our Menu</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      scroll-behavior: smooth;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #1e2a38, #2f3e4d);
+      color: #e8f1f8;
+      min-height: 100vh;
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 64px;
+      background: rgba(30, 42, 56, 0.95);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 2rem;
+      z-index: 1000;
+      box-shadow: 0 2px 12px rgba(127, 255, 212, 0.12);
+    }
+
+    .nav-logo {
+      font-size: 1.8rem;
+      font-family: 'Playfair Display', serif;
+      color: #7FFFD4;
+      letter-spacing: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 1.5rem;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #e8f1f8;
+      position: relative;
+      font-weight: 500;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0%;
+      height: 2px;
+      background: linear-gradient(to right, #7FFFD4, #B19CD9);
+      transition: width 0.3s;
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .banner {
+      margin-top: 64px;
+      padding: 4rem 2rem;
+      background: linear-gradient(120deg, rgba(127,255,212,0.1), rgba(177,156,217,0.1));
+      text-align: center;
+      box-shadow: 0 8px 28px rgba(127,255,212,0.15);
+    }
+
+    .banner-title {
+      font-size: 3rem;
+      font-family: 'Playfair Display', serif;
+      color: #7FFFD4;
+      text-shadow: 0 2px 12px #B19CD9;
+    }
+
+    .banner-slogan {
+      margin-top: 1rem;
+      font-size: 1.3rem;
+      background: linear-gradient(to right, #7FFFD4, #B19CD9);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .banner-btn {
+      margin-top: 2rem;
+      padding: 0.75rem 2rem;
+      font-size: 1rem;
+      background: linear-gradient(to right, #7FFFD4, #B19CD9);
+      border: none;
+      color: #1e2a38;
+      border-radius: 30px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform 0.2s ease, background 0.4s ease;
+    }
+
+    .banner-btn:hover {
+      background: linear-gradient(to right, #B19CD9, #7FFFD4);
+      transform: scale(1.05);
+    }
+
+    .menu-section {
+      padding: 4rem 2rem;
+      background: #2f3e4d;
+    }
+
+    .menu-title {
+      font-size: 2rem;
+      font-family: 'Playfair Display', serif;
+      color: #7FFFD4;
+      margin-bottom: 1rem;
+    }
+
+    .menu-desc {
+      font-size: 1rem;
+      margin-bottom: 2rem;
+      color: #d6e6f2;
+    }
+
+    .dish-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .dish-list li {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 1rem 1.5rem;
+      border-left: 4px solid #7FFFD4;
+      border-radius: 6px;
+      transition: background 0.3s ease;
+    }
+
+    .dish-list li:hover {
+      background: rgba(127, 255, 212, 0.1);
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background: #1e2a38;
+      color: #7FFFD4;
+      font-size: 0.95rem;
+    }
+
+    /* Responsive Styles */
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+      .banner-title {
+        font-size: 2.2rem;
+      }
+      .banner-slogan {
+        font-size: 1.1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-logo">Fusion Eats</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#chicken">Chicken</a></li>
+      <li><a href="#beef">Beef</a></li>
+      <li><a href="#sushi">Sushi</a></li>
+    </ul>
+  </nav>
+
+  <section class="banner" id="home">
+    <h1 class="banner-title">Our Menu</h1>
+    <p class="banner-slogan">Three worlds. Endless flavor.<br>Experience Chicken, Beef & Sushi like never before.</p>
+    <a href="#chicken"><button class="banner-btn">Explore Menu</button></a>
+  </section>
+
+  <section class="menu-section" id="chicken">
+    <h2 class="menu-title">Chicken</h2>
+    <p class="menu-desc">
+      Our chicken dishes fuse global inspiration with local freshness. From crispy bites to fragrant grilled specialties, each plate is a journey in taste.
+    </p>
+    <ul class="dish-list">
+      <li>Honey Garlic Crispy Chicken</li>
+      <li>Spicy Korean Wings</li>
+      <li>Mediterranean Herb Roasted</li>
+      <li>Butter Chicken Curry</li>
+      <li>Lemon Pepper Grilled</li>
+    </ul>
+  </section>
+
+  <section class="menu-section" id="beef">
+    <h2 class="menu-title">Beef</h2>
+    <p class="menu-desc">
+      Savory, juicy, and bold. Our beef selection celebrates classic comfort and daring fusion. Perfectly marbled, expertly seasoned, always satisfying.
+    </p>
+    <ul class="dish-list">
+      <li>Steak au Poivre</li>
+      <li>Sweet Soy Bulgogi</li>
+      <li>BBQ Beef Brisket</li>
+      <li>Thai Basil Beef</li>
+      <li>Argentine Chimichurri</li>
+    </ul>
+  </section>
+
+  <section class="menu-section" id="sushi">
+    <h2 class="menu-title">Sushi</h2>
+    <p class="menu-desc">
+      Fresh, artful, and elegant. Sushi at Fusion Eats is a celebration of Japanese tradition and creative fusion. Roll into flavor with our chef’s specialties.
+    </p>
+    <ul class="dish-list">
+      <li>Salmon Avocado Roll</li>
+      <li>Spicy Tuna Crunch</li>
+      <li>Dragon Roll</li>
+      <li>Vegetable Rainbow</li>
+      <li>Ebi Nigiri</li>
+    </ul>
+  </section>
+
+  <footer>
+    &copy; 2025 Fusion Eats — Taste the Fusion!
+  </footer>
+
+</body>
+</html>
